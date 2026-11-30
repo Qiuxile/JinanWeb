@@ -34,15 +34,20 @@ npm run dev     # 本地开发，默认 http://localhost:5173
 | `npm run check:links` | 检查文档内链（含首页手写 HTML 里的链接） |
 | `npm run verify` | 内链检查 + 构建，提交前跑一遍 |
 
-> 站点内容在 `docs/`，但根目录的 `.vitepress/config.mts` 把 `srcDir` 指向了 `docs`。
-> 所以 `npx vitepress build`（不带参数，Cloudflare Pages / Vercel 的默认探测命令）和 `npm run build` 都能用，产物统一落在根目录的 `.vitepress/dist`。
+> 站点内容在 `docs/`，但根目录的 `.vitepress/` 有两个只做转发的文件：
+>
+> - `config.mts`：把 `srcDir` 指向 `docs`、`outDir` 指向 `.vitepress/dist`
+> - `theme/index.ts`：把 `docs/.vitepress/theme` 转出去（VitePress 只从**根目录**的 `.vitepress/theme` 找主题，少了它就会退回默认主题）
+>
+> 所以 `npx vitepress build`（不带参数，Cloudflare Pages / Vercel 的默认探测命令）和 `npm run build` 产物完全一致，都在 `.vitepress/dist`。改配置 / 主题仍然只改 `docs/` 下的文件。
 
 ## 目录结构
 
 ```text
 .
 ├─ .vitepress/
-│  └─ config.mts          # 只做一件事：srcDir 指向 docs，让根目录构建可用
+│  ├─ config.mts          # 转发：srcDir → docs，outDir → .vitepress/dist
+│  └─ theme/index.ts      # 转发：根目录构建时指向 docs 里的真实主题
 ├─ docs/
 │  ├─ .vitepress/
 │  │  ├─ config.mts        # 导航、侧边栏数据、搜索、页脚等站点配置
