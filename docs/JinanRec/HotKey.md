@@ -1,3 +1,8 @@
+---
+title: HotKey 热键工具
+description: HotKey——拖拽式、零代码的 Windows 热键自动化工具，支持 JSON 配置导入导出，内置 AST 安全沙箱，MIT 开源。
+---
+
 # HotKey — 热键自动化工具
 
 拖拽式零代码热键配置工具，面向非编程用户，通过可视化的操作面板拖拽组合，无需编写代码即可创建复杂的桌面自动化脚本。
@@ -41,7 +46,7 @@ Github仓库地址为: [Github - HotKey](https://github.com/Qiuxile/HotKey)
 
 ## 项目结构
 
-```
+```text
 HotKey/
 ├── main.py                      # 入口文件
 ├── requirements.txt             # 依赖声明
@@ -145,3 +150,10 @@ python main.py
 | `pystray` | 系统托盘图标 |
 | `Pillow` | 托盘图标渲染 |
 | `pyautogui` | GUI 自动化（鼠标/键盘/屏幕操作） |
+
+---
+
+## 相关阅读
+
+- [Jinan 推荐](<./Jinan推荐.md>) —— 我们如何挑选工具
+- [Vibe Coding 工具推荐](</AI/Vibe Coding工具推荐>) —— 用 AI 写脚本，与热键自动化互为补充

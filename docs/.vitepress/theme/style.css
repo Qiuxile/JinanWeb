@@ -1,0 +1,1173 @@
+/**
+ * Jinan 主题 —— 视觉参考 vue-bits.dev
+ * 深色为默认基调：近黑底 + 青柠绿强调色 + 细边框卡片 + Geist 字体
+ * 所有颜色都从这里的变量出发生成，改主题只需要动这一块
+ */
+
+/* ============ 1. 设计变量 ============ */
+:root {
+  /* 品牌 / 强调色（浅色模式用深绿保证对比度） */
+  --vb-accent: #17843a;
+  --vb-accent-bright: #1f9d45;
+  --vb-accent-soft: rgba(31, 157, 69, 0.1);
+  --vb-accent-line: rgba(31, 157, 69, 0.35);
+
+  /* 表面 */
+  --vb-bg: #ffffff;
+  --vb-bg-soft: #fafbfa;
+  --vb-card: #ffffff;
+  --vb-card-hover: #f4f6f4;
+  --vb-ghost: rgba(0, 0, 0, 0.04);
+  --vb-ghost-strong: rgba(0, 0, 0, 0.07);
+
+  /* 描边 */
+  --vb-border: #e3e6e3;
+  --vb-border-strong: #d3d7d3;
+
+  /* 文字 */
+  --vb-text: #0b0d0b;
+  --vb-text-soft: #4f5550;
+  --vb-text-dim: #6c736d;
+
+  /* 形体 */
+  --vb-radius-sm: 8px;
+  --vb-radius: 14px;
+  --vb-radius-lg: 20px;
+  --vb-shadow: 0 1px 2px rgba(11, 13, 11, 0.04);
+  --vb-shadow-hover: 0 18px 40px -20px rgba(11, 13, 11, 0.28);
+  --vb-glow: rgba(31, 157, 69, 0.16);
+
+  /* 映射到 VitePress 变量 */
+  --vp-c-brand-1: var(--vb-accent);
+  --vp-c-brand-2: var(--vb-accent-bright);
+  --vp-c-brand-3: var(--vb-accent-bright);
+  --vp-c-brand-soft: var(--vb-accent-soft);
+
+  --vp-c-bg: var(--vb-bg);
+  --vp-c-bg-alt: var(--vb-bg-soft);
+  --vp-c-bg-soft: #f4f6f4;
+  --vp-c-bg-elv: var(--vb-card);
+
+  --vp-c-text-1: var(--vb-text);
+  --vp-c-text-2: var(--vb-text-soft);
+  --vp-c-text-3: var(--vb-text-dim);
+
+  --vp-c-divider: var(--vb-border);
+  --vp-c-gutter: var(--vb-border);
+  --vp-c-border: var(--vb-border-strong);
+
+  --vp-custom-block-tip-bg: var(--vb-accent-soft);
+  --vp-custom-block-tip-border: var(--vb-accent-line);
+  --vp-custom-block-tip-text: var(--vb-text);
+
+  --vp-code-color: var(--vb-accent);
+  --vp-code-bg: var(--vb-ghost);
+  --vp-code-block-bg: #fafbfa;
+
+  --vp-nav-bg-color: transparent;
+  --vp-sidebar-bg-color: transparent;
+  --vp-nav-height: 64px;
+  /* BranchedMenu 比默认列表宽一点，中文标题才放得下 */
+  --vp-sidebar-width: 320px;
+
+  --vp-font-family-base: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
+    'Noto Sans SC', sans-serif;
+  --vp-font-family-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo,
+    Consolas, 'Liberation Mono', monospace;
+}
+
+.dark {
+  --vb-accent: #7cff67;
+  --vb-accent-bright: #a6ff96;
+  --vb-accent-soft: rgba(124, 255, 103, 0.12);
+  --vb-accent-line: rgba(124, 255, 103, 0.4);
+
+  --vb-bg: #111111;
+  --vb-bg-soft: #0b0d0b;
+  --vb-card: #0b0d0b;
+  --vb-card-hover: #161816;
+  --vb-ghost: rgba(255, 255, 255, 0.07);
+  --vb-ghost-strong: rgba(255, 255, 255, 0.12);
+
+  --vb-border: #222222;
+  --vb-border-strong: #2f362f;
+
+  --vb-text: #ffffff;
+  --vb-text-soft: #a1a1aa;
+  --vb-text-dim: #6c736d;
+
+  --vb-shadow: none;
+  --vb-shadow-hover: 0 24px 60px -28px rgba(0, 0, 0, 0.9);
+  --vb-glow: rgba(124, 255, 103, 0.22);
+
+  --vp-c-bg-soft: #161816;
+  --vp-code-block-bg: #0b0d0b;
+  --vp-c-gutter: #222222;
+}
+
+/* ============ 2. 基础与氛围背景 ============ */
+html {
+  background-color: var(--vb-bg);
+}
+
+body {
+  background-color: var(--vb-bg);
+  background-image:
+    radial-gradient(820px circle at 8% -12%, var(--vb-accent-soft), transparent 58%),
+    radial-gradient(680px circle at 96% 2%, var(--vb-accent-soft), transparent 55%),
+    radial-gradient(circle at 1px 1px, var(--vb-ghost) 1px, transparent 0);
+  background-size: auto, auto, 26px 26px;
+  background-attachment: fixed;
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--vb-accent);
+  color: var(--vb-bg);
+}
+
+/* ============ 3. 顶部导航 ============ */
+.VPNavBar {
+  background-color: color-mix(in srgb, var(--vb-bg) 78%, transparent) !important;
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+}
+
+.VPNavBar .divider {
+  background-color: var(--vb-border) !important;
+}
+
+.VPNavBarTitle .title {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.VPNavBarTitle .logo {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+}
+
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .text {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* 搜索框靠右，和菜单聚在一起 */
+.VPNavBarSearch {
+  flex-grow: 0;
+  padding-left: 0;
+  margin-left: 4px;
+  margin-right: 6px;
+}
+
+.VPNavBarMenuLink.active .VPNavBarMenuLink,
+.VPNavBarMenuLink:hover {
+  color: var(--vb-accent);
+}
+
+/* 搜索框 */
+.VPNavBarSearch .DocSearch-Button,
+.VPNavBarSearchButton {
+  border: 1px solid var(--vb-border);
+  border-radius: 10px;
+  background: var(--vb-ghost);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.VPNavBarSearchButton:hover {
+  border-color: var(--vb-accent-line);
+}
+
+/* ============ 4. 侧边栏 ============ */
+.VPSidebar {
+  background-color: color-mix(in srgb, var(--vb-bg) 72%, transparent) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  /* 隐藏滚动条，内容仍可滚动（侧栏过长时不再出现一条凸起的条） */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.VPSidebar::-webkit-scrollbar,
+#VPSidebarNav::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+#VPSidebarNav {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+/* 侧边栏导航改由 Vue Bits 的 BranchedMenu 渲染：
+   保留 VitePress 的侧栏外壳（宽度、移动端抽屉、滚动），
+   只把默认的分组列表隐藏掉，位置让给插槽里的 <SidebarNav /> */
+#VPSidebarNav {
+  padding-right: 20px;
+}
+
+#VPSidebarNav > .group {
+  display: none !important;
+}
+
+.jinan-sidebar-menu {
+  margin: 4px 0 24px;
+}
+
+.VPSidebarItem.level-0 > .item > .link > .text,
+.VPSidebarItem.level-0 > .item > h2 {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vb-text-dim);
+}
+
+.VPSidebarItem.level-1 .text,
+.VPSidebarItem.level-2 .text,
+.VPSidebarItem.level-3 .text {
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.VPSidebarItem.level-1 > .item,
+.VPSidebarItem.level-2 > .item,
+.VPSidebarItem.level-3 > .item {
+  border-radius: var(--vb-radius-sm);
+  transition: background 0.15s ease;
+}
+
+.VPSidebarItem.level-1 > .item:hover,
+.VPSidebarItem.level-2 > .item:hover {
+  background: var(--vb-ghost);
+}
+
+.VPSidebarItem.level-1.is-active > .item,
+.VPSidebarItem.level-2.is-active > .item {
+  background: var(--vb-ghost);
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--vb-accent);
+  font-weight: 600;
+}
+
+.VPSidebarItem .indicator {
+  background-color: var(--vb-accent) !important;
+}
+
+/* ============ 5. 正文排版 ============ */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.vp-doc h1 {
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.vp-doc h2 {
+  margin-top: 56px;
+  padding-top: 0;
+  border-top: none;
+  font-size: clamp(21px, 2vw, 25px);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+}
+
+.vp-doc h2::before {
+  content: '';
+  display: block;
+  width: 26px;
+  height: 2px;
+  margin-bottom: 14px;
+  border-radius: 2px;
+  background: var(--vb-accent);
+  opacity: 0.9;
+}
+
+.vp-doc h3 {
+  margin-top: 36px;
+  font-size: 17.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.vp-doc h4 {
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.vp-doc a {
+  color: var(--vb-accent);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.vp-doc a:hover {
+  border-bottom-color: var(--vb-accent-line);
+}
+
+.vp-doc strong {
+  color: var(--vb-text);
+  font-weight: 650;
+}
+
+.vp-doc blockquote {
+  margin: 20px 0;
+  padding: 2px 0 2px 18px;
+  border-left: 2px solid var(--vb-accent-line);
+  background: transparent;
+}
+
+.vp-doc blockquote > p {
+  font-size: 15px;
+  color: var(--vb-text-soft);
+}
+
+.vp-doc hr {
+  height: 1px;
+  margin: 40px 0;
+  border: none;
+  background: var(--vb-border);
+}
+
+.vp-doc ul,
+.vp-doc ol {
+  padding-left: 1.2em;
+}
+
+.vp-doc li + li {
+  margin-top: 6px;
+}
+
+.vp-doc li::marker {
+  color: var(--vb-text-dim);
+}
+
+/* 行内代码 */
+.vp-doc :not(pre) > code {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--vb-ghost);
+  color: var(--vb-accent);
+  font-size: 0.86em;
+  font-weight: 500;
+}
+
+/* 代码块 */
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background-color: var(--vp-code-block-bg);
+  box-shadow: var(--vb-shadow);
+}
+
+.vp-doc div[class*='language-'] > span.lang {
+  color: var(--vb-text-dim);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vp-doc div[class*='language-'] > button.copy {
+  border-radius: 8px;
+}
+
+/* 表格 */
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.vp-doc th,
+.vp-doc td {
+  padding: 10px 14px;
+  border: none;
+  border-bottom: 1px solid var(--vb-border);
+}
+
+.vp-doc tr:last-child td {
+  border-bottom: none;
+}
+
+.vp-doc th {
+  background: var(--vb-ghost);
+  color: var(--vb-text-soft);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.vp-doc tr {
+  background: transparent !important;
+}
+
+.vp-doc tr:hover td {
+  background: var(--vb-ghost);
+}
+
+/* 提示块 */
+.vp-doc .custom-block {
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background: var(--vb-card);
+  padding: 16px 18px;
+  font-size: 14.5px;
+}
+
+.vp-doc .custom-block.tip {
+  border-color: var(--vb-accent-line);
+  background: var(--vb-accent-soft);
+}
+
+.vp-doc .custom-block .custom-block-title {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vb-accent);
+}
+
+/* ============ 6. 右侧目录 / 上下篇 / 页脚 ============ */
+.VPDocAsideOutline .outline-link {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vb-text-dim);
+  transition: color 0.15s ease;
+}
+
+.VPDocAsideOutline .outline-link:hover,
+.VPDocAsideOutline .outline-link.active {
+  color: var(--vb-accent);
+}
+
+.VPDocAsideOutline .outline-marker {
+  background-color: var(--vb-accent);
+}
+
+.VPDocOutlineItem .outline-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vb-text-dim);
+}
+
+.VPDocFooter .pager-link {
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background: var(--vb-card);
+  padding: 14px 18px;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.VPDocFooter .pager-link:hover {
+  border-color: var(--vb-accent-line);
+  background: var(--vb-card-hover);
+}
+
+.VPDocFooter .pager-link .desc {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vb-text-dim);
+}
+
+.VPDocFooter .pager-link .title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--vb-text);
+}
+
+.VPDocFooter .edit-link-button,
+.VPDocFooter .VPLastUpdated {
+  font-size: 12.5px;
+  color: var(--vb-text-dim);
+}
+
+/* 页脚 */
+.VPFooter {
+  border-top: 1px solid var(--vb-border) !important;
+  background: transparent !important;
+  padding: 28px 24px;
+}
+
+.VPFooter .message,
+.VPFooter .copyright {
+  font-size: 12.5px;
+  color: var(--vb-text-dim);
+}
+
+/* ============ 7. 首页 ============ */
+.VPHome {
+  padding-bottom: 40px;
+}
+
+.vb-hero {
+  position: relative;
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--vb-border);
+}
+
+.vb-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 660px;
+}
+
+/* 右侧装饰性代码窗口 */
+.vb-hero-visual {
+  display: none;
+}
+
+.vb-window {
+  overflow: hidden;
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background: var(--vb-card);
+  box-shadow: 0 30px 70px -40px var(--vb-glow), var(--vb-shadow);
+}
+
+.vb-window-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--vb-border);
+  background: var(--vb-ghost);
+}
+
+.vb-window-bar i {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vb-border-strong);
+}
+
+.vb-window-bar i:first-child {
+  background: var(--vb-accent);
+}
+
+.vb-window-lang {
+  margin-left: auto;
+  font-family: var(--vp-font-family-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--vb-text-dim);
+}
+
+.vb-window-code {
+  margin: 0 !important;
+  padding: 16px !important;
+  box-sizing: border-box;
+  height: 212px;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  font-family: var(--vp-font-family-mono);
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--vb-text-soft);
+  white-space: pre;
+  overflow: hidden;
+}
+
+/* 打字光标 */
+.vb-caret {
+  display: inline-block;
+  width: 7px;
+  height: 1.05em;
+  margin-left: 1px;
+  vertical-align: text-bottom;
+  background: var(--vb-accent);
+  animation: vb-caret-blink 1.05s steps(1, end) infinite;
+}
+
+@keyframes vb-caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.vb-window-code code {
+  padding: 0 !important;
+  background: none !important;
+  color: inherit !important;
+  font-size: inherit !important;
+  font-weight: 400 !important;
+}
+
+.vb-tok-c {
+  color: var(--vb-text-dim);
+}
+.vb-tok-k {
+  color: var(--vb-accent);
+}
+.vb-tok-s,
+.vb-tok-f {
+  color: var(--vb-text);
+}
+.vb-tok-n {
+  color: var(--vb-text-soft);
+}
+
+@media (min-width: 1200px) {
+  .vb-hero {
+    padding: 76px 0 56px;
+  }
+
+  .vb-hero-visual {
+    display: block;
+    position: absolute;
+    top: 68px;
+    right: 0;
+    width: 330px;
+  }
+}
+
+.vb-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 22px;
+  padding: 5px 12px 5px 10px;
+  border: 1px solid var(--vb-border);
+  border-radius: 999px;
+  background: var(--vb-ghost);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--vb-text-soft);
+}
+
+.vb-eyebrow .vb-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--vb-accent);
+  box-shadow: 0 0 0 4px var(--vb-accent-soft);
+}
+
+.vb-title {
+  margin: 0 0 18px;
+  padding: 0;
+  border: none;
+  font-size: clamp(38px, 6vw, 76px);
+  font-weight: 680;
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+  color: var(--vb-text);
+}
+
+.vb-title .vb-hl {
+  background: linear-gradient(96deg, var(--vb-accent) 10%, var(--vb-accent-bright) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.vb-lead {
+  max-width: 620px;
+  margin: 0 0 30px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.7;
+  color: var(--vb-text-soft);
+}
+
+.vb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 34px;
+}
+
+.vb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 20px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--vb-border);
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  color: var(--vb-text);
+  background: var(--vb-ghost);
+  transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.vb-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--vb-border-strong);
+  background: var(--vb-ghost-strong);
+}
+
+.vb-btn--primary {
+  border-color: transparent;
+  background: var(--vb-accent);
+  color: #0b0d0b;
+  font-weight: 600;
+  box-shadow: 0 10px 30px -12px var(--vb-glow);
+}
+
+/* VitePress 的 .vp-doc a:hover 会把按钮里的文字染成品牌色：
+   深色模式下主按钮本来就是浅绿底，再叠浅绿字就看不清了。
+   这里把按钮（含 hover）的文字色固定住。 */
+.vp-doc .vb-btn,
+.vp-doc .vb-btn span,
+.vp-doc .vb-btn:hover,
+.vp-doc .vb-btn:hover span {
+  color: var(--vb-text);
+}
+
+.vp-doc .vb-btn--primary,
+.vp-doc .vb-btn--primary span,
+.vp-doc .vb-btn--primary:hover,
+.vp-doc .vb-btn--primary:hover span {
+  color: #0b0d0b;
+}
+
+/* 浅色模式下主按钮是深绿底，文字改用白色 */
+:root:not(.dark) .vb-btn--primary,
+:root:not(.dark) .vp-doc .vb-btn--primary,
+:root:not(.dark) .vb-btn--primary span,
+:root:not(.dark) .vp-doc .vb-btn--primary:hover,
+:root:not(.dark) .vb-btn--primary:hover span {
+  color: #ffffff;
+}
+
+.vb-btn--primary:hover {
+  /* 深色模式下保持青柠底（只提亮一点），避免变成浅绿底 + 深字的突兀感 */
+  background: var(--vb-accent);
+  border-color: transparent;
+  box-shadow: 0 16px 40px -12px var(--vb-glow);
+  filter: brightness(1.06) saturate(1.04);
+}
+
+:root:not(.dark) .vb-btn--primary:hover {
+  background: var(--vb-accent-bright);
+  filter: none;
+}
+
+.vb-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  font-size: 12.5px;
+  color: var(--vb-text-dim);
+}
+
+.vb-stats b {
+  color: var(--vb-text);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.vb-sep {
+  width: 1px;
+  height: 12px;
+  background: var(--vb-border);
+}
+
+/* 分区标题 */
+.vb-section {
+  padding: 52px 0 8px;
+}
+
+.vb-section-head {
+  margin-bottom: 24px;
+}
+
+.vb-kicker {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vb-accent);
+}
+
+.vb-section-head h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  border: none;
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+}
+
+.vb-section-head h2::before {
+  display: none;
+}
+
+.vb-section-head p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--vb-text-soft);
+}
+
+/* 卡片网格 */
+.vb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(268px, 1fr));
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.vb-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background: var(--vb-card);
+  color: inherit;
+  text-decoration: none;
+  box-shadow: var(--vb-shadow);
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.vb-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--vb-accent-line);
+  background: var(--vb-card-hover);
+  box-shadow: var(--vb-shadow-hover);
+}
+
+.vb-card:focus-visible {
+  outline: 2px solid var(--vb-accent);
+  outline-offset: 3px;
+}
+
+.vb-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--vb-border);
+  border-radius: 11px;
+  background: var(--vb-ghost);
+  transition: border-color 0.2s ease;
+}
+
+.vb-card:hover .vb-card-icon {
+  border-color: var(--vb-accent-line);
+}
+
+.vb-card-icon img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.vb-card h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--vb-text);
+}
+
+.vb-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--vb-text-soft);
+}
+
+.vb-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.vb-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--vb-border);
+  background: var(--vb-ghost);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--vb-text-dim);
+}
+
+.vb-arrow {
+  font-size: 13px;
+  color: var(--vb-text-dim);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.vb-card:hover .vb-arrow {
+  opacity: 1;
+  transform: translateX(0);
+  color: var(--vb-accent);
+}
+
+/* 推荐工具列表（Vue Bits AnimatedList） */
+.animated-list {
+  margin: 18px 0 8px;
+}
+
+/* 品牌图标缩放进 36px 的图标瓦片 */
+.animated-list__lead img.al-brand-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+/* 首页结尾说明 */
+.vb-note {
+  margin-top: 56px;
+  padding: 22px 24px;
+  border: 1px solid var(--vb-border);
+  border-radius: var(--vb-radius);
+  background: var(--vb-card);
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--vb-text-soft);
+}
+
+.vb-note a {
+  color: var(--vb-accent);
+  border-bottom: 1px solid transparent;
+  text-decoration: none;
+}
+
+.vb-note a:hover {
+  border-bottom-color: var(--vb-accent-line);
+}
+
+/* ============ 8. 响应式 ============ */
+@media (max-width: 960px) {
+  .vb-hero {
+    padding-top: 40px;
+  }
+
+  .vb-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .vb-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vb-title {
+    letter-spacing: -0.03em;
+  }
+
+  .vb-section {
+    padding-top: 40px;
+  }
+
+  .vp-doc table {
+    font-size: 13px;
+  }
+}
+
+/* ============ 9. 动效降级 ============ */
+@media (prefers-reduced-motion: reduce) {
+  .vb-card,
+  .vb-btn,
+  .vb-arrow {
+    transition: none;
+  }
+
+  .vb-card:hover,
+  .vb-btn:hover {
+    transform: none;
+  }
+
+  .vb-caret {
+    animation: none;
+  }
+}
+
+/* ============ 10. 动效（滚动进场 / 路由切换 / 微交互） ============ */
+@media (prefers-reduced-motion: no-preference) {
+  /* 滚动进场：由 motion.ts 给内容块打上 data-motion */
+  .vb-motion [data-motion] {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+    transition:
+      opacity 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .vb-motion [data-motion].is-in {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* 路由切换：整页轻微上浮 */
+  .vb-motion .vb-page-in {
+    animation: vb-page-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* 首页 hero 分段入场 */
+  .vb-hero-inner > * {
+    animation: vb-rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .vb-hero-inner > *:nth-child(1) {
+    animation-delay: 0.04s;
+  }
+  .vb-hero-inner > *:nth-child(2) {
+    animation-delay: 0.1s;
+  }
+  .vb-hero-inner > *:nth-child(3) {
+    animation-delay: 0.18s;
+  }
+  .vb-hero-inner > *:nth-child(4) {
+    animation-delay: 0.26s;
+  }
+  .vb-hero-inner > *:nth-child(5) {
+    animation-delay: 0.34s;
+  }
+
+  .vb-hero-visual {
+    animation: vb-rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+  }
+}
+
+@keyframes vb-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes vb-page-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* 导航链接：悬停时从左展开下划线 */
+.VPNavBarMenuLink {
+  position: relative;
+}
+
+.VPNavBarMenuLink::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 8px;
+  height: 1px;
+  background: var(--vb-accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.VPNavBarMenuLink:hover::after,
+.VPNavBarMenuLink.active::after {
+  transform: scaleX(1);
+}
+
+/* 卡片图标：悬停轻抬 */
+.vb-card .vb-card-icon {
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.2s ease;
+}
+
+.vb-card:hover .vb-card-icon {
+  transform: translateY(-1px) scale(1.05);
+}
+
+/* 表格行、代码块：轻微的悬浮反馈 */
+.vp-doc td {
+  transition: background-color 0.16s ease;
+}
+
+.vp-doc div[class*='language-'] {
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.vp-doc div[class*='language-']:hover {
+  border-color: var(--vb-border-strong);
+}
+
+/* 主题切换按钮：轻旋转 */
+.VPSwitchAppearance .check {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.VPSwitchAppearance:hover .check {
+  transform: rotate(18deg);
+}
+
+/* 返回顶部 / 目录按钮 */
+.VPLocalNavOutlineDropdown button {
+  transition: color 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .VPNavBarMenuLink::after,
+  .vb-card .vb-card-icon,
+  .VPSwitchAppearance .check {
+    transition: none;
+  }
+
+  .vp-doc div[class*='language-'] {
+    transition: none;
+  }
+}

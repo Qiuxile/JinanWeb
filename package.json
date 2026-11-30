@@ -1,21 +1,34 @@
 {
   "name": "jinan",
   "version": "1.0.0",
-  "description": "优雅的知识库 & 开发指南",
-  "main": "index.js",
+  "private": true,
+  "description": "Jinan - 优雅的知识库 & 开发指南（基于 VitePress 的中文编程文档站）",
+  "type": "commonjs",
   "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "check:links": "node scripts/check-links.mjs",
+    "verify": "npm run check:links && npm run build"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "vitepress",
+    "documentation",
+    "knowledge-base",
+    "tutorial",
+    "zh-CN"
+  ],
+  "author": "Qiuxile",
   "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "vitepress": "^1.6.3"
+  "engines": {
+    "node": ">=18.18.0"
   },
-  "dependencies": {
-    "three": "^0.184.0"
+  "devDependencies": {
+    "@hugeicons/core-free-icons": "^4.4.0",
+    "@hugeicons/vue": "^1.0.8",
+    "vitepress": "^1.6.3"
   }
 }

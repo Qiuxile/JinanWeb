@@ -1,3 +1,8 @@
+---
+title: C++ Primer Plus（第 6 版）笔记
+description: 《C++ Primer Plus（第 6 版）》全书 18 章与 10 篇附录的中文学习笔记，附完整目录导航与阅读建议。
+---
+
 # C++ Primer Plus（第6版）笔记
 
 > Stephen Prata 著 | 基于 C++11 标准

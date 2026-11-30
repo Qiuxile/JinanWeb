@@ -1,143 +1,160 @@
-# Jinan
-**Jinan - 优雅的知识库 & 开发指南**
-## 📚 编程语言
-
-<div class="category-grid">
-  <div class="category-card">
-    <svg class="category-icon" fill="none" viewBox="16 16 32 32"><path fill="url(#python__a)" d="M31.885 16c-8.124 0-7.617 3.523-7.617 3.523l.01 3.65h7.752v1.095H21.197S16 23.678 16 31.876c0 8.196 4.537 7.906 4.537 7.906h2.708v-3.804s-.146-4.537 4.465-4.537h7.688s4.32.07 4.32-4.175v-7.019S40.374 16 31.885 16zm-4.275 2.454a1.394 1.394 0 1 1 0 2.79 1.393 1.393 0 0 1-1.395-1.395c0-.771.624-1.395 1.395-1.395z"/><path fill="url(#python__b)" d="M32.115 47.833c8.124 0 7.617-3.523 7.617-3.523l-.01-3.65H31.97v-1.095h10.832S48 40.155 48 31.958c0-8.197-4.537-7.906-4.537-7.906h-2.708v3.803s.146 4.537-4.467 4.537h-7.688s-4.32-.07-4.32 4.175v7.019s-.656 4.247 7.833 4.247zm4.275-2.454a1.393 1.393 0 0 1-1.395-1.395 1.394 1.394 0 1 1 1.395 1.395z"/><defs><linearGradient id="python__a" x1="19.075" x2="34.898" y1="18.782" y2="34.658" gradientUnits="userSpaceOnUse"><stop stop-color="#387EB8"/><stop offset="1" stop-color="#366994"/></linearGradient><linearGradient id="python__b" x1="28.809" x2="45.803" y1="28.882" y2="45.163" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE052"/><stop offset="1" stop-color="#FFC331"/></linearGradient></defs></svg>
-    <h3><a href="/Python/Python教程">Python</a></h3>
-    <p>优雅简洁的高级编程语言</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 306 345" fill="none"><g clip-path="url(#c__a)"><path fill="#00599C" d="M302.107 258.262c2.401-4.159 3.893-8.845 3.893-13.053V99.139c0-4.207-1.49-8.892-3.892-13.051L153 172.175l149.107 86.087Z"/><path fill="#004482" d="m166.25 341.193 126.5-73.034c3.644-2.104 6.956-5.737 9.357-9.897L153 172.175 3.893 258.263c2.4 4.159 5.714 7.793 9.357 9.896l126.5 73.034c7.287 4.208 19.213 4.208 26.5 0Z"/><path fill="#659AD2" d="M302.108 86.087c-2.402-4.16-5.715-7.793-9.358-9.897L166.25 3.156c-7.287-4.208-19.213-4.208-26.5 0L13.25 76.19C5.962 80.397 0 90.725 0 99.14v146.069c0 4.208 1.491 8.894 3.893 13.053L153 172.175l149.108-86.088Z"/><path fill="#fff" d="M153 274.175c-56.243 0-102-45.757-102-102s45.757-102 102-102c36.292 0 70.139 19.53 88.331 50.968l-44.143 25.544c-9.105-15.736-26.038-25.512-44.188-25.512-28.122 0-51 22.878-51 51 0 28.121 22.878 51 51 51 18.152 0 35.085-9.776 44.191-25.515l44.143 25.543c-18.192 31.441-52.04 50.972-88.334 50.972Z"/></g><defs><clipPath id="c__a"><path fill="#fff" d="M0 0h306v344.35H0z"/></clipPath></defs></svg>
-    <h3><a href="/C/C教程">C 语言</a></h3>
-    <p>系统级开发的基石语言</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" preserveAspectRatio="xMidYMid" viewBox="0 0 256 288"><path fill="#649AD2" d="M255.987 84.59c-.002-4.837-1.037-9.112-3.13-12.781-2.054-3.608-5.133-6.632-9.261-9.023-34.08-19.651-68.195-39.242-102.264-58.913-9.185-5.303-18.09-5.11-27.208.27-13.565 8-81.48 46.91-101.719 58.632C4.071 67.6.015 74.984.013 84.58 0 124.101.013 163.62 0 203.141c0 4.73.993 8.923 2.993 12.537 2.056 3.717 5.177 6.824 9.401 9.269 20.24 11.722 88.164 50.63 101.726 58.631 9.121 5.382 18.027 5.575 27.215.27 34.07-19.672 68.186-39.262 102.272-58.913 4.224-2.444 7.345-5.553 9.401-9.267 1.997-3.614 2.992-7.806 2.992-12.539 0 0 0-79.018-.013-118.539"/><path fill="#004482" d="m128.392 143.476-125.4 72.202c2.057 3.717 5.178 6.824 9.402 9.269 20.24 11.722 88.164 50.63 101.726 58.631 9.121 5.382 18.027 5.575 27.215.27 34.07-19.672 68.186-39.262 102.272-58.913 4.224-2.444 7.345-5.553 9.401-9.267l-124.616-72.192"/><path fill="#1A4674" d="M91.25 164.863c7.297 12.738 21.014 21.33 36.75 21.33 15.833 0 29.628-8.7 36.888-21.576l-36.496-21.141-37.142 21.387"/><path fill="#01589C" d="M255.987 84.59c-.002-4.837-1.037-9.112-3.13-12.781l-124.465 71.667 124.616 72.192c1.997-3.614 2.99-7.806 2.992-12.539 0 0 0-79.018-.013-118.539"/><path fill="#FFF" d="M249.135 148.636h-9.738v9.74h-9.74v-9.74h-9.737V138.9h9.737v-9.738h9.74v9.738h9.738v9.737ZM128 58.847c31.135 0 58.358 16.74 73.17 41.709l.444.759-37.001 21.307c-7.333-12.609-20.978-21.094-36.613-21.094-23.38 0-42.333 18.953-42.333 42.332a42.13 42.13 0 0 0 5.583 21.003c7.297 12.738 21.014 21.33 36.75 21.33 15.659 0 29.325-8.51 36.647-21.153l.241-.423 36.947 21.406c-14.65 25.597-42.228 42.851-73.835 42.851-31.549 0-59.084-17.185-73.754-42.707-7.162-12.459-11.26-26.904-11.26-42.307 0-46.95 38.061-85.013 85.014-85.013Zm75.865 70.314v9.738h9.737v9.737h-9.737v9.74h-9.738v-9.74h-9.738V138.9h9.738v-9.738h9.738Z"/></svg>
-    <h3><a href="/C++/CppHome">C++</a></h3>
-    <p>高性能的面向对象语言</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 207 78"><g fill="#3aceffff" fill-rule="evenodd"><path d="m16.2 24.1c-.4 0-.5-.2-.3-.5l2.1-2.7c.2-.3.7-.5 1.1-.5h35.7c.4 0 .5.3.3.6l-1.7 2.6c-.2.3-.7.6-1 .6z"/><path d="m1.1 33.3c-.4 0-.5-.2-.3-.5l2.1-2.7c.2-.3.7-.5 1.1-.5h45.6c.4 0 .6.3.5.6l-.8 2.4c-.1.4-.5.6-.9.6z"/><path d="m25.3 42.5c-.4 0-.5-.3-.3-.6l1.4-2.5c.2-.3.6-.6 1-.6h20c.4 0 .6.3.6.7l-.2 2.4c0 .4-.4.7-.7.7z"/><g transform="translate(55)"><path d="m74.1 22.3c-6.3 1.6-10.6 2.8-16.8 4.4-1.5.4-1.6.5-2.9-1-1.5-1.7-2.6-2.8-4.7-3.8-6.3-3.1-12.4-2.2-18.1 1.5-6.8 4.4-10.3 10.9-10.2 19 .1 8 5.6 14.6 13.5 15.7 6.8.9 12.5-1.5 17-6.6.9-1.1 1.7-2.3 2.7-3.7-3.6 0-8.1 0-19.3 0-2.1 0-2.6-1.3-1.9-3 1.3-3.1 3.7-8.3 5.1-10.9.3-.6 1-1.6 2.5-1.6h36.4c-.2 2.7-.2 5.4-.6 8.1-1.1 7.2-3.8 13.8-8.2 19.6-7.2 9.5-16.6 15.4-28.5 17-9.8 1.3-18.9-.6-26.9-6.6-7.4-5.6-11.6-13-12.7-22.2-1.3-10.9 1.9-20.7 8.5-29.3 7.1-9.3 16.5-15.2 28-17.3 9.4-1.7 18.4-.6 26.5 4.9 5.3 3.5 9.1 8.3 11.6 14.1.6.9.2 1.4-1 1.7z"/><path d="m107.2 77.6c-9.1-.2-17.4-2.8-24.4-8.8-5.9-5.1-9.6-11.6-10.8-19.3-1.8-11.3 1.3-21.3 8.1-30.2 7.3-9.6 16.1-14.6 28-16.7 10.2-1.8 19.8-.8 28.5 5.1 7.9 5.4 12.8 12.7 14.1 22.3 1.7 13.5-2.2 24.5-11.5 33.9-6.6 6.7-14.7 10.9-24 12.8-2.7.5-5.4.6-8 .9zm23.8-40.4c-.1-1.3-.1-2.3-.3-3.3-1.8-9.9-10.9-15.5-20.4-13.3-9.3 2.1-15.3 8-17.5 17.4-1.8 7.8 2 15.7 9.2 18.9 5.5 2.4 11 2.1 16.3-.6 7.9-4.1 12.2-10.5 12.7-19.1z" fill-rule="nonzero"/></g></g></svg>
-    <h3><a href="/Go/Go教程">Go</a></h3>
-    <p>Google 的现代化编程语言</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" fill="none" viewBox="0 0 224 224"><path fill="#909090ff" d="M218.46 109.358l-9.062-5.614c-.076-.882-.162-1.762-.258-2.642l7.803-7.265a3.107 3.107 0 00.933-2.89 3.093 3.093 0 00-1.967-2.312l-9.97-3.715c-.25-.863-.512-1.72-.781-2.58l6.214-8.628a3.114 3.114 0 00-.592-4.263 3.134 3.134 0 00-1.431-.637l-10.507-1.709a80.869 80.869 0 00-1.263-2.353l4.417-9.7a3.12 3.12 0 00-.243-3.035 3.106 3.106 0 00-2.705-1.385l-10.671.372a85.152 85.152 0 00-1.685-2.044l2.456-10.381a3.125 3.125 0 00-3.762-3.763l-10.384 2.456a88.996 88.996 0 00-2.047-1.684l.373-10.671a3.11 3.11 0 00-1.385-2.704 3.127 3.127 0 00-3.034-.246l-9.681 4.417c-.782-.429-1.567-.854-2.353-1.265l-1.713-10.506a3.098 3.098 0 00-1.887-2.373 3.108 3.108 0 00-3.014.35l-8.628 6.213c-.85-.27-1.703-.53-2.56-.778l-3.716-9.97a3.111 3.111 0 00-2.311-1.97 3.134 3.134 0 00-2.89.933l-7.266 7.802a93.746 93.746 0 00-2.643-.258l-5.614-9.082A3.125 3.125 0 00111.97 4c-1.09 0-2.085.56-2.642 1.478l-5.615 9.081a93.32 93.32 0 00-2.642.259l-7.266-7.802a3.13 3.13 0 00-2.89-.933 3.106 3.106 0 00-2.312 1.97l-3.715 9.97c-.857.247-1.71.506-2.56.778L73.7 12.588a3.101 3.101 0 00-3.014-.35A3.127 3.127 0 0068.8 14.61l-1.713 10.506c-.79.41-1.575.832-2.353 1.265l-9.681-4.417a3.125 3.125 0 00-4.42 2.95l.372 10.67c-.69.553-1.373 1.115-2.048 1.685l-10.383-2.456a3.143 3.143 0 00-2.93.832 3.124 3.124 0 00-.833 2.93l2.436 10.383a93.897 93.897 0 00-1.68 2.043l-10.672-.372a3.138 3.138 0 00-2.704 1.385 3.126 3.126 0 00-.246 3.035l4.418 9.7c-.43.779-.855 1.563-1.266 2.353l-10.507 1.71a3.097 3.097 0 00-2.373 1.886 3.117 3.117 0 00.35 3.013l6.214 8.628a89.12 89.12 0 00-.78 2.58l-9.97 3.715a3.117 3.117 0 00-1.035 5.202l7.803 7.265c-.098.879-.184 1.76-.258 2.642l-9.062 5.614A3.122 3.122 0 004 112.021c0 1.092.56 2.084 1.478 2.642l9.062 5.614c.074.882.16 1.762.258 2.642l-7.803 7.265a3.117 3.117 0 001.034 5.201l9.97 3.716a110 110 0 00.78 2.58l-6.212 8.627a3.112 3.112 0 00.6 4.27c.419.33.916.547 1.443.63l10.507 1.709c.407.792.83 1.576 1.265 2.353l-4.417 9.68a3.126 3.126 0 002.95 4.42l10.65-.374c.553.69 1.115 1.372 1.685 2.047l-2.435 10.383a3.09 3.09 0 00.831 2.91 3.117 3.117 0 002.931.83l10.384-2.436a82.268 82.268 0 002.047 1.68l-.371 10.671a3.11 3.11 0 001.385 2.704 3.125 3.125 0 003.034.241l9.681-4.416c.779.432 1.563.854 2.353 1.265l1.713 10.505a3.147 3.147 0 001.887 2.395 3.111 3.111 0 003.014-.349l8.628-6.213c.853.271 1.71.535 2.58.783l3.716 9.969a3.112 3.112 0 002.312 1.967 3.112 3.112 0 002.89-.933l7.266-7.802c.877.101 1.761.186 2.642.264l5.615 9.061a3.12 3.12 0 002.642 1.478 3.165 3.165 0 002.663-1.478l5.614-9.061c.884-.078 1.765-.163 2.643-.264l7.265 7.802a3.106 3.106 0 002.89.933 3.105 3.105 0 002.312-1.967l3.716-9.969c.863-.248 1.719-.512 2.58-.783l8.629 6.213a3.12 3.12 0 004.9-2.045l1.713-10.506c.793-.411 1.577-.838 2.353-1.265l9.681 4.416a3.13 3.13 0 003.035-.241 3.126 3.126 0 001.385-2.704l-.372-10.671a81.794 81.794 0 002.046-1.68l10.383 2.436a3.123 3.123 0 003.763-3.74l-2.436-10.382a84.588 84.588 0 001.68-2.048l10.672.374a3.104 3.104 0 002.704-1.385 3.118 3.118 0 00.244-3.035l-4.417-9.68c.43-.779.852-1.563 1.263-2.353l10.507-1.709a3.08 3.08 0 002.373-1.886 3.11 3.11 0 00-.35-3.014l-6.214-8.627c.272-.857.532-1.717.781-2.58l9.97-3.716a3.109 3.109 0 001.967-2.311 3.107 3.107 0 00-.933-2.89l-7.803-7.265c.096-.88.182-1.761.258-2.642l9.062-5.614a3.11 3.11 0 001.478-2.642 3.157 3.157 0 00-1.476-2.663h-.064zm-60.687 75.337c-3.468-.747-5.656-4.169-4.913-7.637a6.412 6.412 0 017.617-4.933c3.468.741 5.676 4.169 4.933 7.637a6.414 6.414 0 01-7.617 4.933h-.02zm-3.076-20.847c-3.158-.677-6.275 1.334-6.936 4.5l-3.22 15.026c-9.929 4.5-21.055 7.018-32.614 7.018-11.89 0-23.12-2.622-33.234-7.328l-3.22-15.026c-.677-3.158-3.778-5.18-6.936-4.499l-13.273 2.848a80.222 80.222 0 01-6.853-8.091h64.61c.731 0 1.218-.132 1.218-.797v-22.91c0-.665-.487-.797-1.218-.797H94.133v-14.469h20.415c1.864 0 9.97.533 12.551 10.898.811 3.179 2.601 13.54 3.818 16.863 1.214 3.715 6.152 11.146 11.415 11.146h32.202c.365 0 .755-.041 1.166-.116a80.56 80.56 0 01-7.307 8.587l-13.583-2.911-.113.058zm-89.38 20.537a6.407 6.407 0 01-7.617-4.933c-.74-3.467 1.462-6.894 4.934-7.637a6.417 6.417 0 017.617 4.933c.74 3.468-1.464 6.894-4.934 7.637zm-24.564-99.28a6.438 6.438 0 01-3.261 8.484c-3.241 1.438-7.019-.025-8.464-3.261-1.445-3.237.025-7.039 3.262-8.483a6.416 6.416 0 018.463 3.26zM33.22 102.94l13.83-6.15c2.952-1.311 4.294-4.769 2.972-7.72l-2.848-6.44H58.36v50.362h-22.5a79.158 79.158 0 01-3.014-21.672c0-2.869.155-5.697.452-8.483l-.08.103zm60.687-4.892v-14.86h26.629c1.376 0 9.722 1.59 9.722 7.822 0 5.18-6.399 7.038-11.663 7.038h-24.77.082zm96.811 13.375c0 1.973-.072 3.922-.216 5.862h-8.113c-.811 0-1.137.532-1.137 1.327v3.715c0 8.752-4.934 10.671-9.268 11.146-4.129.464-8.691-1.726-9.248-4.252-2.436-13.684-6.482-16.595-12.881-21.672 7.948-5.036 16.204-12.487 16.204-22.498 0-10.753-7.369-17.523-12.385-20.847-7.059-4.644-14.862-5.572-16.968-5.572H52.899c11.374-12.673 26.835-21.673 44.174-24.975l9.887 10.361a5.849 5.849 0 008.278.19l11.064-10.568c23.119 4.314 42.729 18.721 54.082 38.598l-7.576 17.09c-1.306 2.951.027 6.419 2.973 7.72l14.573 6.48c.255 2.607.383 5.224.384 7.843l-.021.052zM106.912 24.94a6.398 6.398 0 019.062.209 6.437 6.437 0 01-.213 9.082 6.396 6.396 0 01-9.062-.21 6.436 6.436 0 01.213-9.083v.002zm75.137 60.476a6.402 6.402 0 018.463-3.26 6.425 6.425 0 013.261 8.482 6.402 6.402 0 01-8.463 3.261 6.425 6.425 0 01-3.261-8.483z"/></svg>
-    <h3><a href="/Rust/Rust教程">Rust</a></h3>
-    <p>内存安全的系统级语言</p>
-  </div>
-</div>
-
+---
+layout: home
+title: 首页
 ---
 
-## 🤖 AI/智能开发
-
-<div class="category-grid">
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-    <h3><a href="/AI/机器学习">机器学习</a></h3>
-    <p>监督学习、无监督学习、模型评估</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-    <h3><a href="/AI/深度学习">深度学习</a></h3>
-    <p>TensorFlow、PyTorch、卷积神经网络</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-    <h3><a href="/AI/自然语言处理">自然语言处理</a></h3>
-    <p>文本预处理、Transformers、文本生成</p>
-  </div>
-
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12s1.5-2 4-2 4 2 4 2-1.5 2-4 2-4-2-4-2z"/><circle cx="12" cy="12" r="3"/></svg>
-    <h3><a href="/AI/计算机视觉">计算机视觉</a></h3>
-    <p>图像处理、目标检测、图像生成</p>
-  </div>
+<section class="vb-hero">
+<div class="vb-hero-inner">
+<p class="vb-eyebrow"><span class="vb-dot"></span>持续更新 · 中文编程知识库</p>
+<h1 class="vb-title">优雅的<span class="vb-hl">知识库</span><br>与开发指南</h1>
+<p class="vb-lead">从 C、C++ 到 Python、Go、Rust，再到 AI 与游戏开发 —— 一份持续维护的中文学习地图。每个系列都能从第一行代码读到最后一次部署。</p>
+<div class="vb-actions">
+<a class="vb-btn vb-btn--primary" href="/C++/CppHome.html">从 C++ 开始 <span aria-hidden="true">→</span></a>
+<a class="vb-btn" href="/JinanRec/Jinan推荐.html">看看推荐</a>
 </div>
-
-## 🎮 游戏制作
-<div class="category-grid">
-  <div class="category-card">
-    <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" width="135.41" height="128" viewBox="0 0 256 242"><path fill="#FFF" d="M240.34 164.491s-.374-2.29-.592-2.27l-41.548 4.01a6.75 6.75 0 0 0-6.106 6.268l-1.141 16.36l-32.143 2.293l-2.186-14.826c-.487-3.298-3.367-5.784-6.7-5.784H106.07c-3.332 0-6.212 2.486-6.699 5.784l-2.187 14.826l-32.143-2.293L63.9 172.5a6.75 6.75 0 0 0-6.105-6.27l-41.569-4.007c-.215-.02-.372 2.271-.587 2.271l-.056 8.992l35.205 5.677l1.153 16.506c.233 3.341 2.93 6.043 6.273 6.283l44.268 3.158q.251.018.499.019c3.326 0 6.202-2.488 6.689-5.786l2.249-15.256h32.158l2.25 15.256c.485 3.297 3.364 5.784 6.696 5.784q.245 0 .485-.017l44.274-3.158c3.343-.24 6.04-2.942 6.274-6.283l1.151-16.506l35.19-5.703z"/><path fill="#478CBF" d="M101.963 0C90.269 2.6 78.7 6.219 67.854 11.678c.248 9.576.867 18.752 2.122 28.073c-4.212 2.699-8.638 5.015-12.572 8.174c-3.998 3.075-8.08 6.018-11.7 9.614c-7.23-4.782-14.883-9.277-22.767-13.245C14.438 53.44 6.49 63.313 0 74.359c4.884 7.9 9.982 15.305 15.488 22.333h.153v67.798q.187 0 .372.018l41.564 4.006a4.475 4.475 0 0 1 4.034 4.145l1.282 18.348l36.256 2.587l2.497-16.934a4.476 4.476 0 0 1 4.43-3.822h43.85a4.475 4.475 0 0 1 4.428 3.822l2.497 16.934l36.258-2.587l1.28-18.348a4.48 4.48 0 0 1 4.035-4.145l41.547-4.006a5 5 0 0 1 .37-.018v-5.41l.018-.007V96.692h.153c5.506-7.028 10.602-14.434 15.488-22.333c-6.49-11.047-14.44-20.92-22.938-30.065c-7.882 3.967-15.538 8.462-22.769 13.245c-3.618-3.596-7.694-6.54-11.697-9.615c-3.933-3.159-8.365-5.475-12.57-8.173c1.252-9.32 1.872-18.497 2.121-28.074C177.301 6.218 165.733 2.6 154.033 0c-4.672 7.851-8.944 16.352-12.664 24.664c-4.412-.737-8.844-1.01-13.282-1.064v-.005c-.03 0-.06.005-.086.005c-.028 0-.057-.005-.085-.005v.005c-4.446.053-8.875.327-13.288 1.064C110.91 16.353 106.641 7.85 101.963 0M15.57 173.457c.017 4.016.068 8.416.068 9.293c0 39.472 50.073 58.444 112.282 58.662h.154c62.21-.218 112.266-19.19 112.266-58.662c0-.892.055-5.274.073-9.293l-37.359 3.603l-1.288 18.446a4.476 4.476 0 0 1-4.146 4.152l-44.274 3.159a4.477 4.477 0 0 1-4.746-3.813l-2.538-17.217h-36.126l-2.538 17.217a4.473 4.473 0 0 1-4.746 3.813l-44.274-3.159a4.476 4.476 0 0 1-4.146-4.152l-1.286-18.446z"/><path fill="#FFF" d="M69.079 99.178c-13.828 0-25.045 11.205-25.045 25.035c0 13.84 11.216 25.05 25.045 25.05c13.834 0 25.048-11.21 25.048-25.05c0-13.83-11.214-25.035-25.048-25.035m117.84 0c-13.837 0-25.05 11.205-25.05 25.035c0 13.84 11.213 25.05 25.05 25.05c13.827 0 25.042-11.21 25.042-25.05c0-13.83-11.215-25.035-25.042-25.035m-58.925 14.65c-4.454 0-8.063 3.285-8.063 7.327v23.06c0 4.045 3.61 7.326 8.063 7.326s8.07-3.281 8.07-7.327v-23.059c0-4.042-3.617-7.327-8.07-7.327"/><path fill="#414042" d="M71.475 109.077c-9.182 0-16.625 7.447-16.625 16.627s7.443 16.619 16.625 16.619c9.187 0 16.627-7.44 16.627-16.62s-7.44-16.626-16.627-16.626m113.043 0c-9.18 0-16.617 7.447-16.617 16.627s7.438 16.619 16.617 16.619c9.19 0 16.626-7.44 16.626-16.62s-7.437-16.626-16.626-16.626"/></svg>
-    <h3><a href="/Godot/Godot">HotKey</a></h3>
-    <p>热键自动化工具</p>
-  </div>
+<div class="vb-stats"><span><b>59</b> 篇文档</span><span class="vb-sep"></span><span><b>5</b> 门语言</span><span class="vb-sep"></span><span><b>4</b> 个板块</span><span class="vb-sep"></span><span>持续更新</span></div>
 </div>
-
-## 😁 Jinan推荐
-<div class="category-grid">
-  <div class="category-card">
-    <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-    <h3><a href="/JinanRec/HotKey">HotKey</a></h3>
-    <p>热键自动化工具</p>
-  </div>
+<div class="vb-hero-visual" aria-hidden="true">
+<HelloTyping />
 </div>
+</section>
 
-<style>
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1rem;
-  margin-bottom: 2rem;
-}
+<section class="vb-section">
+<header class="vb-section-head">
+<span class="vb-kicker">01 — Languages</span>
+<h2>从第一行代码到系统编程</h2>
+<p>五门语言，五个独立的系列：语法、内存模型、并发与工程实践。</p>
+</header>
+<div class="vb-grid">
+<a class="vb-card" href="/Python/Python教程.html">
+<span class="vb-card-icon"><img src="/icons/python.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Python</h3>
+<p>语法简洁的入门首选：基础语法、数据类型、函数到面向对象。</p>
+<span class="vb-card-meta"><span class="vb-pill">5 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/C/C教程.html">
+<span class="vb-card-icon"><img src="/icons/c.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>C 语言</h3>
+<p>指针、结构体、文件操作——系统级开发的基石。</p>
+<span class="vb-card-meta"><span class="vb-pill">5 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/C++/CppHome.html">
+<span class="vb-card-icon"><img src="/icons/cpp.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>C++</h3>
+<p>《C++ Primer Plus（第 6 版）》全书 18 章 + 10 篇附录笔记。</p>
+<span class="vb-card-meta"><span class="vb-pill">29 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/Go/Go教程.html">
+<span class="vb-card-icon"><img src="/icons/go.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Go</h3>
+<p>为并发而生的工程语言：语法、Goroutine 与网络编程。</p>
+<span class="vb-card-meta"><span class="vb-pill">4 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/Rust/Rust教程.html">
+<span class="vb-card-icon"><img src="/icons/rust.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Rust</h3>
+<p>无 GC 的内存安全：所有权、借用与生命周期。</p>
+<span class="vb-card-meta"><span class="vb-pill">5 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+</section>
 
-.category-card {
-  background: var(--vp-c-bg-alt);
-  border-radius: 8px;
-  padding: 1.25rem;
-  border: 1px solid var(--vp-c-divider);
-  transition: all 0.2s ease;
-}
+<section class="vb-section">
+<header class="vb-section-head">
+<span class="vb-kicker">02 — AI</span>
+<h2>智能开发，从概念到落地</h2>
+<p>先建立整体地图，再按兴趣深入某一个方向。</p>
+</header>
+<div class="vb-grid">
+<a class="vb-card" href="/AI/AI教程.html">
+<span class="vb-card-icon"><img src="/icons/ai.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>AI 教程总览</h3>
+<p>从环境搭建到机器学习、深度学习的学习路线。</p>
+<span class="vb-card-meta"><span class="vb-pill">6 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/AI/机器学习.html">
+<span class="vb-card-icon"><img src="/icons/machine-learning.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>机器学习</h3>
+<p>监督学习、无监督学习与模型评估方法。</p>
+<span class="vb-card-meta"><span class="vb-pill">入门</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/AI/深度学习.html">
+<span class="vb-card-icon"><img src="/icons/deep-learning.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>深度学习</h3>
+<p>TensorFlow / PyTorch、卷积神经网络与训练技巧。</p>
+<span class="vb-card-meta"><span class="vb-pill">进阶</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/AI/自然语言处理.html">
+<span class="vb-card-icon"><img src="/icons/nlp.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>自然语言处理</h3>
+<p>文本预处理、Transformers 与文本生成。</p>
+<span class="vb-card-meta"><span class="vb-pill">专题</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/AI/计算机视觉.html">
+<span class="vb-card-icon"><img src="/icons/vision.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>计算机视觉</h3>
+<p>图像处理、目标检测与图像生成。</p>
+<span class="vb-card-meta"><span class="vb-pill">专题</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/AI/Vibe Coding工具推荐.html">
+<span class="vb-card-icon"><img src="/icons/vibe.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Vibe Coding 工具</h3>
+<p>用自然语言写代码：工具对比、API 选择与实践建议。</p>
+<span class="vb-card-meta"><span class="vb-pill">选型指南</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+</section>
 
-.category-card:hover {
-  border-color: var(--vp-c-divider-light);
-  box-shadow: var(--vp-shadow-2);
-}
+<section class="vb-section">
+<header class="vb-section-head">
+<span class="vb-kicker">03 — Game</span>
+<h2>用 Godot 做出第一个可玩原型</h2>
+<p>节点与场景、GDScript、信号，一两个小时的入门路径。</p>
+</header>
+<div class="vb-grid">
+<a class="vb-card" href="/Godot/Godot教程.html">
+<span class="vb-card-icon"><img src="/icons/godot.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Godot 4 入门</h3>
+<p>节点与场景、GDScript、信号，以及第一个 2D 项目。</p>
+<span class="vb-card-meta"><span class="vb-pill">持续更新</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/Godot/关于/前言.html">
+<span class="vb-card-icon"><img src="/icons/godot.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>关于本教程</h3>
+<p>适用版本、阅读顺序与写作约定。</p>
+<span class="vb-card-meta"><span class="vb-pill">说明</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+</section>
 
-.category-icon {
-  width: 3rem;
-  height: 3rem;
-  margin-bottom: 0.75rem;
-  display: block;
-}
+<section class="vb-section">
+<header class="vb-section-head">
+<span class="vb-kicker">04 — Picks</span>
+<h2>只推荐亲手用过的工具</h2>
+<p>不凑数、不复述官网：每个工具都配一页完整说明，写清它解决什么问题、怎么装、怎么用、有哪些坑。</p>
+</header>
+<div class="vb-grid">
+<a class="vb-card" href="/JinanRec/Jinan推荐.html">
+<span class="vb-card-icon"><img src="/icons/jinan.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>推荐清单</h3>
+<p>筛选标准、分类导航与已收录工具的总览。</p>
+<span class="vb-card-meta"><span class="vb-pill">栏目</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/JinanRec/Tr.html">
+<span class="vb-card-icon"><img src="/icons/tr.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>Tr</h3>
+<p>终端里的 AI 翻译：CLI + TUI 双形态，支持文件翻译、管道与离线词典。</p>
+<span class="vb-card-meta"><span class="vb-pill">开源 · 纯 Go</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+<a class="vb-card" href="/JinanRec/HotKey.html">
+<span class="vb-card-icon"><img src="/icons/hotkey.svg" alt="" width="24" height="24" loading="lazy"></span>
+<h3>HotKey</h3>
+<p>拖拽式、零代码的热键自动化工具，内置 AST 安全沙箱。</p>
+<span class="vb-card-meta"><span class="vb-pill">开源 · MIT</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+</a>
+</div>
+</section>
 
-/* SVG主题颜色适配 */
-.category-icon path {
-  transition: fill 0.3s ease;
-}
-
-.category-icon svg {
-  transition: all 0.3s ease;
-}
-
-.category-card h3 {
-  margin: 0 0 0.375rem 0;
-  font-size: 1.125rem;
-  font-weight: 600;
-}
-
-.category-card h3 a {
-  color: var(--vp-c-text-1);
-  text-decoration: none;
-}
-
-.category-card h3 a:hover {
-  color: var(--vp-c-brand);
-}
-
-.category-card p {
-  margin: 0;
-  color: var(--vp-c-text-2);
-  font-size: 0.875rem;
-}
-
-</style>
+<div class="vb-note">
+<b>Jinan</b> 是一个持续更新的中文编程知识库。发现错误或有想补充的内容，点击任意页面底部的「在 GitHub 上编辑此页」即可参与，也可以直接到 <a href="https://github.com/Qiuxile/JinanWeb">GitHub</a> 提 Issue。
+</div>

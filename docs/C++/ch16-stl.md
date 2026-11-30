@@ -229,7 +229,7 @@ for (list<int>::iterator it = lst.begin(); it != lst.end(); ++it) {
 
 ### 16.4.3 迭代器层次结构
 
-```
+```text
 input_iterator → forward_iterator → bidirectional_iterator → random_access_iterator
 ```
 
