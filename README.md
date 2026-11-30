@@ -29,22 +29,28 @@ npm run dev     # 本地开发，默认 http://localhost:5173
 | 命令 | 作用 |
 | --- | --- |
 | `npm run dev` | 启动开发服务器，支持热更新 |
-| `npm run build` | 构建静态站点到 `docs/.vitepress/dist` |
+| `npm run build` | 构建静态站点到 `.vitepress/dist` |
 | `npm run preview` | 预览构建产物 |
 | `npm run check:links` | 检查文档内链（含首页手写 HTML 里的链接） |
 | `npm run verify` | 内链检查 + 构建，提交前跑一遍 |
+
+> 站点内容在 `docs/`，但根目录的 `.vitepress/config.mts` 把 `srcDir` 指向了 `docs`。
+> 所以 `npx vitepress build`（不带参数，Cloudflare Pages / Vercel 的默认探测命令）和 `npm run build` 都能用，产物统一落在根目录的 `.vitepress/dist`。
 
 ## 目录结构
 
 ```text
 .
+├─ .vitepress/
+│  └─ config.mts          # 只做一件事：srcDir 指向 docs，让根目录构建可用
 ├─ docs/
 │  ├─ .vitepress/
 │  │  ├─ config.mts        # 导航、侧边栏数据、搜索、页脚等站点配置
 │  │  └─ theme/
 │  │     ├─ style.css      # 设计令牌与全站样式
 │  │     ├─ Layout.vue     # 把 BranchedMenu 挂进侧边栏插槽
-│  │     └─ components/    # HelloTyping / BranchedMenu / SidebarNav
+│  │     ├─ motion.ts      # 滚动进场 / 路由切换动效
+│  │     └─ components/    # HelloTyping / BranchedMenu / SidebarNav / AnimatedList / ToolsIndex
 │  ├─ public/              # 静态资源（favicon、logo、图标）
 │  ├─ index.md             # 首页（hero + 分类卡片 + 打字动画）
 │  ├─ C/ C++/ Python/ …    # 各语言教程，按目录分侧边栏
@@ -70,11 +76,27 @@ npm run dev     # 本地开发，默认 http://localhost:5173
 
 ```bash
 npm run build
-# 产物：docs/.vitepress/dist
+# 产物：.vitepress/dist
 ```
 
-- **部署在域名根目录**（Vercel / Netlify / 自有服务器）：无需改动配置。
-- **部署在 GitHub Pages 项目路径**（`https://<user>.github.io/JinanWeb/`）：需要在 `config.mts` 中设置 `base: '/JinanWeb/'`，否则静态资源会 404。
+> **别用 `vitepress build docs`**：那样会把站点根设成 `docs`，产物落到 `docs/.vitepress/dist`，和主流平台的默认配置对不上。统一走 `npm run build`（等价于根目录的 `npx vitepress build`）。
+
+### Cloudflare Pages
+
+| 配置项 | 值 |
+| --- | --- |
+| 框架预设 | VitePress（或 None） |
+| 构建命令 | `npm run build`（`npx vitepress build` 也行） |
+| 输出目录 | `.vitepress/dist` |
+| 根目录 | 仓库根（留空） |
+| Node 版本 | 18.18+（建议 20 / 22） |
+
+之前的构建失败就是这里用了 `npx vitepress build` 但站点内容在 `docs/`——根目录的 `.vitepress/config.mts` 已经把 `srcDir` 指向 `docs`，现在默认命令也能正确构建。
+
+### 其它平台
+
+- **Vercel / Netlify**：构建命令 `npm run build`，输出目录 `.vitepress/dist`。
+- **GitHub Pages 项目路径**（`https://<user>.github.io/JinanWeb/`）：在 `docs/.vitepress/config.mts` 里加 `base: '/JinanWeb/'`，否则静态资源 404。
 
 ## 主题与设计
 

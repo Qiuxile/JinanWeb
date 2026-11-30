@@ -1,5 +1,10 @@
 # 依赖与构建产物
 node_modules/
+# 根配置构建出来的产物（Cloudflare Pages 等默认命令）
+.vitepress/dist/
+.vitepress/cache/
+.vitepress/.temp/
+# 直接用 docs 作为根时的产物
 docs/.vitepress/cache/
 docs/.vitepress/dist/
 docs/.vitepress/.temp/

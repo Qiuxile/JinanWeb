@@ -5,12 +5,9 @@
   "description": "Jinan - 优雅的知识库 & 开发指南（基于 VitePress 的中文编程文档站）",
   "type": "commonjs",
   "scripts": {
-    "dev": "vitepress dev docs",
-    "build": "vitepress build docs",
-    "preview": "vitepress preview docs",
-    "docs:dev": "vitepress dev docs",
-    "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs",
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
     "check:links": "node scripts/check-links.mjs",
     "verify": "npm run check:links && npm run build"
   },
