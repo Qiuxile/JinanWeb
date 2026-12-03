@@ -26,6 +26,12 @@ export default defineConfig({
   metaChunk: true,
 
   head: [
+    // 首屏就套用侧边栏的收起状态，避免先展开再收起的闪动
+    [
+      'script',
+      {},
+      `try{if(localStorage.getItem('jinan-sidebar-collapsed')==='1')document.documentElement.classList.add('vb-sidebar-collapsed')}catch(e){}`
+    ],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#111111' }],
@@ -175,7 +181,8 @@ export default defineConfig({
             { text: '教程总览', link: '/Go/Go教程' },
             { text: '基础语法', link: '/Go/Go基础语法' },
             { text: '并发编程', link: '/Go/Go并发' },
-            { text: '网络编程', link: '/Go/Go网络' }
+            { text: '网络编程', link: '/Go/Go网络' },
+            { text: '命令行：Cobra', link: '/Go/Go命令行' }
           ]
         }
       ],

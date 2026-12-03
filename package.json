@@ -5,9 +5,10 @@
   "description": "Jinan - 优雅的知识库 & 开发指南（基于 VitePress 的中文编程文档站）",
   "type": "commonjs",
   "scripts": {
-    "dev": "vitepress dev",
+    "dev": "vitepress dev --port 3000",
+    "dev:5173": "vitepress dev --port 5173",
     "build": "vitepress build",
-    "preview": "vitepress preview",
+    "preview": "vitepress preview --port 3001",
     "check:links": "node scripts/check-links.mjs",
     "verify": "npm run check:links && npm run build"
   },

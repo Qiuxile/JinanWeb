@@ -23,14 +23,15 @@
 
 ```bash
 npm install     # 安装依赖
-npm run dev     # 本地开发，默认 http://localhost:5173
+npm run dev     # 本地开发，默认 http://localhost:3000
 ```
 
 | 命令 | 作用 |
 | --- | --- |
-| `npm run dev` | 启动开发服务器，支持热更新 |
+| `npm run dev` | 启动开发服务器（3000 端口），支持热更新 |
+| `npm run dev:5173` | 用 Vite 默认的 5173 端口启动（端口被系统保留时不要用） |
 | `npm run build` | 构建静态站点到 `.vitepress/dist` |
-| `npm run preview` | 预览构建产物 |
+| `npm run preview` | 预览构建产物（3001 端口） |
 | `npm run check:links` | 检查文档内链（含首页手写 HTML 里的链接） |
 | `npm run verify` | 内链检查 + 构建，提交前跑一遍 |
 
@@ -117,6 +118,31 @@ npm run build
 - 深浅两种模式都做了适配，改完样式请各看一遍（`prefers-reduced-motion` 也已处理）。
 
 ## 故障排查
+
+### `npm run dev` 报 `listen EACCES: permission denied ::1:5173`
+
+**5173 被 Windows 占住了**，不是代码也不是依赖问题。装了 WSL2 / Docker Desktop / Hyper-V 的机器上，系统会预留一大段动态端口，落在里面的端口谁绑都报 `EACCES`（有时是 `WSAEACCES` / 10013）。
+
+查证：
+
+```powershell
+netsh int ipv4 show excludedportrange protocol=tcp
+netsh int ipv6 show excludedportrange protocol=tcp
+```
+
+如果 `5173` 落在某个 `Start–End` 区间里（例如 `5158–5257`），就是它。`npm run dev` 已经改用 **3000** 端口，`npm run preview` 用 **3001**，都在这类保留段之外；想用 5173 可以 `npm run dev:5173`，但要先腾出这个端口。
+
+三种解法：
+
+1. **换端口**（推荐）：`npm run dev -- --port 4000`，或改 `package.json` 里 `dev` 脚本的 `--port`。
+2. **释放保留段**（管理员 PowerShell，重启后可能复发）：
+   ```powershell
+   net stop winnat
+   net start winnat
+   ```
+3. **永久固定端口**（管理员）：用 `netsh int ipv4 add excludedportrange protocol=tcp startport=5173 numberofports=1` 先把端口登记成"保留给应用"，再重启 winnat 后即可绑定。
+
+> 判断要点：报错是 `EACCES` 且 `Get-NetTCPConnection -LocalPort 5173` 查不到占用者 —— 那就是系统保留，不是别的程序在跑。
 
 ### `npm run dev` 报 `Failed to write to output file ... Access is denied`
 

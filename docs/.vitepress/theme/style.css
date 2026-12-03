@@ -185,13 +185,110 @@ body {
 }
 
 /* ============ 4. 侧边栏 ============ */
+/* 毛玻璃：半透明底 + 强模糊 + 细边框，能透出背后的点阵和光晕 */
 .VPSidebar {
-  background-color: color-mix(in srgb, var(--vb-bg) 72%, transparent) !important;
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background-color: color-mix(in srgb, var(--vb-bg) 52%, transparent) !important;
+  backdrop-filter: blur(22px) saturate(1.7);
+  -webkit-backdrop-filter: blur(22px) saturate(1.7);
+  border-right: 1px solid var(--vb-border);
   /* 隐藏滚动条，内容仍可滚动（侧栏过长时不再出现一条凸起的条） */
   scrollbar-width: none;
   -ms-overflow-style: none;
+}
+
+/* 移动端抽屉是盖在正文上的，玻璃别做太透，保证可读性 */
+@media (max-width: 959px) {
+  .VPSidebar {
+    background-color: color-mix(in srgb, var(--vb-bg) 84%, transparent) !important;
+    border-right: none;
+  }
+}
+
+/* ---- 收起 / 展开（仅桌面端，且只在有侧栏的页面显示） ---- */
+.vb-sb-toggle {
+  display: none;
+}
+
+@media (min-width: 960px) {
+  .VPNavBar:not(.has-sidebar) .vb-sb-toggle {
+    display: none !important;
+  }
+
+  .VPNavBar.has-sidebar .vb-sb-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    /* 推到最后一位：贴着侧栏右边缘，而不是挤在搜索框旁边 */
+    margin-right: auto;
+    border: 1px solid var(--vb-border);
+    border-radius: 8px;
+    background: var(--vb-ghost);
+    color: var(--vb-text-soft);
+    cursor: pointer;
+    transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease,
+      transform 0.2s ease;
+  }
+
+  .vb-sb-toggle:hover {
+    color: var(--vb-accent);
+    border-color: var(--vb-accent-line);
+    background: var(--vb-ghost-strong);
+  }
+
+  .vb-sb-toggle-icon {
+    width: 6px;
+    height: 6px;
+    border-left: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.22s ease;
+  }
+
+  .vb-sb-toggle[data-collapsed] .vb-sb-toggle-icon {
+    transform: rotate(-135deg);
+  }
+}
+
+@media (min-width: 960px) {
+  /* 收起后：侧栏滑走，正文与导航回到无侧栏布局 */
+  html.vb-sidebar-collapsed .VPSidebar {
+    transform: translateX(-100%);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  html.vb-sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  html.vb-sidebar-collapsed .VPNavBar.has-sidebar .title {
+    position: static;
+    width: auto;
+  }
+
+  html.vb-sidebar-collapsed .VPNavBar.has-sidebar .content,
+  html.vb-sidebar-collapsed .VPNavBar.has-sidebar .content-body {
+    padding-left: 0 !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  html.vb-sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: calc((100vw - var(--vp-layout-max-width)) / 2) !important;
+    padding-right: calc((100vw - var(--vp-layout-max-width)) / 2) !important;
+  }
+
+  html.vb-sidebar-collapsed .VPNavBar.has-sidebar .content {
+    padding-left: calc((100vw - var(--vp-layout-max-width)) / 2) !important;
+  }
+
+  html.vb-sidebar-collapsed .VPNavBar.has-sidebar .title {
+    padding-left: max(32px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2));
+  }
 }
 
 .VPSidebar::-webkit-scrollbar,
@@ -448,27 +545,36 @@ body {
   color: var(--vb-accent);
 }
 
-/* ============ 6. 右侧目录 / 上下篇 / 页脚 ============ */
-.VPDocAsideOutline .outline-link {
-  font-size: 13px;
-  line-height: 1.6;
-  color: var(--vb-text-dim);
-  transition: color 0.15s ease;
+/* ============ 6. 右侧大纲 / 上下篇 / 页脚 ============ */
+/* 自定义大纲顶替默认 outline：只有我们的大纲渲染出来后才隐藏默认的，
+   这样首屏（尚未 hydrate）仍能看到默认目录，不会出现空白 */
+.VPDocAside:has(.vb-outline) .VPDocAsideOutline {
+  display: none !important;
 }
 
-.VPDocAsideOutline .outline-link:hover,
-.VPDocAsideOutline .outline-link.active {
-  color: var(--vb-accent);
+/* 自定义大纲面板：列表过长时面板自身滚动，隐藏滚动条 */
+.vb-outline {
+  max-height: calc(100vh - var(--vp-nav-height) - 168px);
+  padding-right: 2px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
-.VPDocAsideOutline .outline-marker {
-  background-color: var(--vb-accent);
+.vb-outline::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
 }
 
-.VPDocOutlineItem .outline-title {
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+.vb-outline-title {
+  margin: 0 0 12px;
+  font-family: var(--vp-font-family-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--vb-text-dim);
 }

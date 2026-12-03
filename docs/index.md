@@ -12,7 +12,7 @@ title: 首页
 <a class="vb-btn vb-btn--primary" href="/C++/CppHome.html">从 C++ 开始 <span aria-hidden="true">→</span></a>
 <a class="vb-btn" href="/JinanRec/Jinan推荐.html">看看推荐</a>
 </div>
-<div class="vb-stats"><span><b>59</b> 篇文档</span><span class="vb-sep"></span><span><b>5</b> 门语言</span><span class="vb-sep"></span><span><b>4</b> 个板块</span><span class="vb-sep"></span><span>持续更新</span></div>
+<div class="vb-stats"><span><b>60</b> 篇文档</span><span class="vb-sep"></span><span><b>5</b> 门语言</span><span class="vb-sep"></span><span><b>4</b> 个板块</span><span class="vb-sep"></span><span>持续更新</span></div>
 </div>
 <div class="vb-hero-visual" aria-hidden="true">
 <HelloTyping />
@@ -47,8 +47,8 @@ title: 首页
 <a class="vb-card" href="/Go/Go教程.html">
 <span class="vb-card-icon"><img src="/icons/go.svg" alt="" width="24" height="24" loading="lazy"></span>
 <h3>Go</h3>
-<p>为并发而生的工程语言：语法、Goroutine 与网络编程。</p>
-<span class="vb-card-meta"><span class="vb-pill">4 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
+<p>为并发而生的工程语言：语法、Goroutine、网络与命令行工具。</p>
+<span class="vb-card-meta"><span class="vb-pill">5 篇</span><span class="vb-arrow" aria-hidden="true">→</span></span>
 </a>
 <a class="vb-card" href="/Rust/Rust教程.html">
 <span class="vb-card-icon"><img src="/icons/rust.svg" alt="" width="24" height="24" loading="lazy"></span>

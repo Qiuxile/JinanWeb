@@ -1,11 +1,11 @@
 ---
 title: Go 语言教程
-description: Go 中文教程：语法基础、Goroutine 并发模型与 net/http 网络编程。
+description: Go 中文教程：语法基础、Goroutine 并发模型、net/http 网络编程，以及用 Cobra 写命令行工具。
 ---
 
 # Go 语言教程
 
-> 本系列共 4 篇。Go 的语法很少，重点在并发模型和工程实践。
+> 本系列共 5 篇。Go 的语法很少，重点在并发模型和工程实践。
 
 ## 本系列目录
 
@@ -14,6 +14,7 @@ description: Go 中文教程：语法基础、Goroutine 并发模型与 net/http
 | [基础语法](./Go基础语法.md) | 变量、类型、流程控制、函数、结构体 |
 | [并发编程](./Go并发.md) | Goroutine、Channel、sync 与常见并发模式 |
 | [网络编程](./Go网络.md) | net/http、TCP、JSON 与中间件 |
+| [命令行：Cobra](./Go命令行.md) | 命令 / 参数 / 标志、Hooks、补全与文档生成 |
 
 ## Go 语言简介
 
@@ -334,4 +335,5 @@ func main() {
 
 - [并发编程](./Go并发.md) —— Go 的招牌能力，建议重点掌握
 - [网络编程](./Go网络.md) —— 用 net/http 写第一个服务
+- [命令行：Cobra](./Go命令行.md) —— 把脚本包装成一个像样的 CLI 工具
 - 相关：[Rust 教程](/Rust/Rust教程) —— 同样主打性能，但走的是零成本抽象路线
